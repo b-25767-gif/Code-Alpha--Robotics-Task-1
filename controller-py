@@ -1,0 +1,9 @@
+def main(args=None):
+    rclpy.init(args=args)
+    robot_node = RobotController()
+    rclpy.spin(robot_node)  # Keep node running
+    robot_node.destroy_node()
+    rclpy.shutdown()
+
+if __name__ == '__main__':
+    main()
